@@ -1,0 +1,9 @@
+git add .  (adc mudanças)
+
+git commit -m "feat: Adiciona funcionalidade de criação de usuário" (confirma)
+
+git push (envia tudo)
+
+
+ver as oastas que deveria ver
+ls -a
